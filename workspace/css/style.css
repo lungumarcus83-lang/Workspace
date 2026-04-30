@@ -1,0 +1,217 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Logo */
+.logo {
+    position: fixed;
+    top: 10px;
+    left: 5%;
+    height: 40px;
+    z-index: 10;
+}
+
+/* Navigation */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 10px 5%;
+    background-color: transparent;
+    z-index: 10;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+/* Hero section */
+.hero {
+    height: 100vh;
+    width: 100%;
+    background-image: url('../images/appleComputer.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+}
+
+.hero h1 {
+    font-size: 45px;
+}
+
+/* Services section */
+.services {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 50px 0;
+    background-color: #fff;
+}
+
+.box {
+    width: 30%;
+    text-align: center;
+    padding: 20px;
+    font-size: 18px;
+}
+
+/* Highlight section */
+.highlight {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 50px 0;
+    background-color: #fff;
+}
+
+.highlight h2 {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.highlight button {
+    padding: 10px 20px;
+    background-color: rgb(226, 194, 13);
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Clients section */
+.clients {
+    padding: 50px 0;
+    background-color: #fff;
+    text-align: center;
+}
+
+.clients h2 {
+    margin-bottom: 30px;
+}
+
+.testimonials {
+    display: flex;
+    justify-content: space-around;
+}
+
+.card {
+    width: 30%;
+    padding: 20px;
+}
+
+/* Footer */
+.footer {
+    background-color: #f1a706;
+    color: #fff;
+    padding: 50px 0 0 0;
+    text-align: center;
+}
+
+.footer h2 {
+    margin-bottom: 20px;
+}
+
+.subscribe-form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.subscribe-form input {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+.subscribe-form button {
+    padding: 10px 20px;
+    background-color: #0b3ee7;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.logo-section,
+.links-section {
+    margin: 20px 0;
+}
+
+.links-section a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.divider {
+    height: 1px;
+    background-color: #fff;
+    margin: 20px 0 0 0;
+}
+
+/* GREY SECTION BELOW WHITE LINE */
+.footer-bottom {
+    background-color: grey;
+    padding: 30px 20px;
+    margin-top: 0;
+}
+
+.lorem {
+    max-width: 600px;
+    margin: 0 auto;
+    color: #fff;
+    text-align: center;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+    .services,
+    .testimonials {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .box,
+    .card {
+        width: 80%;
+        margin-bottom: 20px;
+    }
+
+    .subscribe-form {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .subscribe-form input,
+    .subscribe-form button {
+        width: 80%;
+        max-width: 300px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+    }
+}
